@@ -1,5 +1,7 @@
 -- if true then return end
 
+local utils = require "utils"
+
 -- This will run last in the setup process.
 -- This is just pure lua so anything that doesn't
 -- fit in the normal config locations above can go here
@@ -36,6 +38,21 @@ vim.api.nvim_create_autocmd({ "CursorMoved", "CursorMovedI", "DiagnosticChanged"
     vim.g.gitblame_display_virtual_text = has_diagnostics(lnum) and 0 or 1
   end,
 })
+
+-- Override vim.ui.open function on Windows
+if utils.os.name == "windows" then
+  local original_open = vim.ui.open
+
+  ---@diagnostic disable-next-line: duplicate-set-field
+  vim.ui.open = function(path, opts)
+    opts = vim.tbl_extend("keep", opts or {}, {
+      -- cmd = { "explorer.exe" },
+      cmd = { "rundll32.exe", "url.dll,FileProtocolHandler" },
+    })
+
+    return original_open(path, opts)
+  end
+end
 
 -- Treesitter env variable
 vim.fn.setenv("CC", "clang")
