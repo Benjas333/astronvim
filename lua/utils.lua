@@ -7,7 +7,7 @@ local uv = vim.uv or vim.loop
 ---@field arch "amd64"|"arm64"
 
 local uname = uv.os_uname()
-local os = uname.sysname
+local os = uname.sysname:lower()
 local arch = uname.machine
 
 if os == "linux" then
