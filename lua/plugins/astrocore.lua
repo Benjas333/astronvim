@@ -134,8 +134,8 @@ return {
         },
 
         ["<Leader>P"] = {
-          function() require("precognition").peek() end,
-          desc = "Peek Precognition Hints",
+          function() require("precognition").toggle() end,
+          desc = "Toggle Precognition Hints",
         },
       },
 
