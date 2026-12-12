@@ -1,6 +1,7 @@
 ---@type LazySpec
 return {
   "jake-stewart/multicursor.nvim",
+  branch = "native",
   dependencies = {
     {
       "AstroNvim/astroui",
