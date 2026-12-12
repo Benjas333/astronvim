@@ -2,6 +2,12 @@
 -- PLEASE REMOVE THE EXAMPLES YOU HAVE NO INTEREST IN BEFORE ENABLING THIS FILE
 -- Here are some examples:
 
+local function is_multicursor_inactive()
+  local mc = package.loaded["multicursor-nvim"]
+
+  return mc == nil or mc.numCursors() <= 1
+end
+
 ---@type LazySpec
 return {
   -- == Examples of Overriding Plugins ==
@@ -216,7 +222,7 @@ return {
       completion = {
         list = {
           selection = {
-            -- auto_insert = false,
+            auto_insert = is_multicursor_inactive,
           },
         },
         menu = {
@@ -236,6 +242,7 @@ return {
         },
         ghost_text = {
           -- enabled = true,
+          enabled = function() return not is_multicursor_inactive() end,
         },
       },
       cmdline = {
