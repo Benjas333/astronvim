@@ -6,7 +6,10 @@ return {
     {
       "AstroNvim/astroui",
       ---@type AstroUIOpts
-      opts = { icons = { Multicursor = "󰗧" } },
+      opts = {
+        icons = { Multicursor = "󰗧" },
+        highlights = { init = { MCursor = { link = "MultiCursorCursor" } } },
+      },
     },
     {
       "AstroNvim/astrocore",
