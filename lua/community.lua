@@ -127,6 +127,7 @@ return {
   { import = "astrocommunity.workflow.precognition-nvim" },
   {
     "tris203/precognition.nvim",
+    branch = "feat/multiple-cursor-support",
     ---@module "precognition"
     ---@type Precognition.Config
     ---@diagnostic disable: missing-fields
