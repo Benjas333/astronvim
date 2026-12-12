@@ -59,6 +59,23 @@ return {
       --   },
       --   -- root_dir = require("lspconfig").util.root_pattern("package.json", ".git"),
       -- },
+      lua_ls = {
+        cmd = {
+          "lua-language-server",
+          -- "--loglevel=trace",
+          -- "--logpath=C:/Temp/luals/",
+        },
+        settings = {
+          Lua = {
+            codeLens = {
+              enable = false,
+            },
+            format = {
+              enable = false,
+            },
+          },
+        },
+      },
     },
     -- customize how language servers are attached
     handlers = {
