@@ -132,6 +132,11 @@ return {
           "<Cmd>ToggleTerm direction=vertical<CR>",
           desc = "ToggleTerm vertical split",
         },
+
+        ["<Leader>P"] = {
+          function() require("precognition").peek() end,
+          desc = "Peek Precognition Hints",
+        },
       },
 
       x = {

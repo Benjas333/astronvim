@@ -125,4 +125,13 @@ return {
     },
   },
   { import = "astrocommunity.workflow.precognition-nvim" },
+  {
+    "tris203/precognition.nvim",
+    ---@module "precognition"
+    ---@type Precognition.Config
+    ---@diagnostic disable: missing-fields
+    opts = {
+      startVisible = false,
+    },
+  },
 }
