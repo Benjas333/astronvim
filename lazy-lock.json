@@ -1,5 +1,5 @@
 {
-  "AstroNvim": { "branch": "main", "commit": "fc95d5d331b897b1c6b46cbfa4e0251d8d9be6b7" },
+  "AstroNvim": { "branch": "main", "commit": "a6aca91632fb745fde46cf29e1a5c13ee4596146" },
   "Comment.nvim": { "branch": "master", "commit": "e30b7f2008e52442154b66f7c519bfd2f1e32acb" },
   "LuaSnip": { "branch": "master", "commit": "642b0c595e11608b4c18219e93b88d7637af27bc" },
   "TakaTime": { "branch": "main", "commit": "b26458bfc2f55b3e5debb7c7c5374c7344545734" },
