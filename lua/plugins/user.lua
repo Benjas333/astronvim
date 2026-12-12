@@ -8,8 +8,8 @@ return {
   ---@type LazySpec
   {
     "nvim-neo-tree/neo-tree.nvim",
-    ---@module "neo-tree"
-    ---@type neotree.Config
+    --[[ ---@module "neo-tree"
+    ---@type neotree.Config ]]
     opts = {
       default_component_configs = {
         indent = {
@@ -210,8 +210,8 @@ return {
 
   {
     "saghen/blink.cmp",
-    ---@module "blink.cmp"
-    ---@type blink.cmp.Config
+    --[[ ---@module "blink.cmp"
+    ---@type blink.cmp.Config ]]
     opts = {
       completion = {
         list = {
