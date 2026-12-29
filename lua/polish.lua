@@ -26,12 +26,12 @@ vim.api.nvim_create_autocmd("BufEnter", {
   callback = function(args) reload_indentation(args.buf) end,
 })
 
--- Remove t from formatoptions
--- vim.api.nvim_create_autocmd("FileType", {
---   desc = "Avoid auto hard line wrap when writing",
---   pattern = "*",
---   callback = function() vim.opt_local.formatoptions:remove { "t", "a" } end,
--- })
+-- Remove t and a from formatoptions
+vim.api.nvim_create_autocmd("FileType", {
+  desc = "Avoid auto hard line wrap when writing",
+  pattern = "*",
+  callback = function() vim.opt_local.formatoptions:remove { "t", "a" } end,
+})
 
 -- Hide git blame on lines with diagnostics
 local function has_diagnostics(lnum) return #vim.diagnostic.get(0, { lnum = lnum }) > 0 end
