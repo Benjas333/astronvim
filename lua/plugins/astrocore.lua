@@ -39,9 +39,10 @@ return {
     -- passed to `vim.filetype.add`
     filetypes = {
       -- see `:h vim.filetype.add` for usage
-      -- extension = {
-      --   foo = "fooscript",
-      -- },
+      extension = {
+        -- foo = "fooscript",
+        nuon = "json",
+      },
       -- filename = {
       --   [".foorc"] = "fooscript",
       -- },
