@@ -134,6 +134,10 @@ return {
           desc = "ToggleTerm vertical split",
         },
 
+        ["<Leader>O"] = {
+          function() require("precognition").peek() end,
+          desc = "Peek Precognition Hints",
+        },
         ["<Leader>P"] = {
           function() require("precognition").toggle() end,
           desc = "Toggle Precognition Hints",
