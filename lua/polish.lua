@@ -21,6 +21,11 @@ vim.api.nvim_create_autocmd("User", {
   callback = function(args) reload_indentation(args.buf) end,
 })
 
+vim.api.nvim_create_autocmd("BufEnter", {
+  group = augroup,
+  callback = function(args) reload_indentation(args.buf) end,
+})
+
 -- Remove t from formatoptions
 -- vim.api.nvim_create_autocmd("FileType", {
 --   desc = "Avoid auto hard line wrap when writing",
